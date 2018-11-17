@@ -18,8 +18,11 @@
 * Craftable Items
 * Inventory Items
 
-## # Scanning
+## Scanning
 Upon startup, all storage chests are scanned once. As items are imported/exported, these are tracked internally.
 
 * If you manually take/put items from the chest, you can select the Setup button and do a force rescan.
 * If you do this frequently for a chest, you can configure a time interval for scanning this chest. This is done in that node's configuration.
+
+## Help! My system is offline
+This means that one (or more) of your configured storage chests is disconnected. To resolve, go to the node configuration and find the chest (It will be highlighted in red). Either reconnect this chest, or use the "-" button to remove.
