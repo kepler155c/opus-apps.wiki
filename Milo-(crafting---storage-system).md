@@ -1,4 +1,10 @@
 # Installation / Updating Milo
+Milo requires Opus OS. To install:
+
+`> pastebin run uzghlbnc` (currently milo is **only** available on branch 'develop1-8')
+
+When Opus OS is installed, run the following:
+
 `> package install milo`
 
 or
