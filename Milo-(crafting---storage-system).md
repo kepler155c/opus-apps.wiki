@@ -1,3 +1,10 @@
+# Installation / Updating Milo
+`> package install milo`
+
+or
+
+`> package update milo`
+
 # Milo's main screen
 
 ![](http://i75.photobucket.com/albums/i283/joebodo/Main%20screen-a_zps7dfdyptn.png)
