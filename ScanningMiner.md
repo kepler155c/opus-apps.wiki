@@ -1,6 +1,7 @@
 A very efficient mining program utilizing Plethora's block scanner.
 
 ## Requirements
+* Advanced Turtle
 * Diamond Pickaxe
 * Ender Modem
 * Block Scanner
