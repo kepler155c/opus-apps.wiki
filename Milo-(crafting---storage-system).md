@@ -5,12 +5,12 @@ Milo requires Opus OS. To install:
 
 When Opus OS is installed, run the following:
 
-`> package install core`
+`> package install core`  
 `> package install milo`
 
 or
 
-`> package update core`
+`> package update core`  
 `> package update milo`
 
 # Milo's main screen
