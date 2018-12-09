@@ -21,6 +21,8 @@ From the neural interface or pocket computer, establish trust:
 trust <turtle ID>
 ```
 
+Provide the turtle with roughly 1000 fuel. The turtle will refuel while mining with either lava or fuel (mainly lava once found).
+
 ## Mining
 Place the turtle at the center of the area you would like to mine.
 For best performance, set the turtle at a Y location that is a multiple of 16 (16, 32, 48, 64, etc).
