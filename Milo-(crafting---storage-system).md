@@ -1,3 +1,11 @@
+# Requirements
+Milo is very modular and can be extended by adding additional storage, monitors, and machines. For the very basic system, the following are required:
+* Advanced Turtle
+* Introspection Module
+* Wired Modem
+* Crafting Table
+* Chest
+
 # Installation / Updating Milo
 Milo requires Opus OS. To install:
 
