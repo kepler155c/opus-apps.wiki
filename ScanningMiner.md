@@ -33,6 +33,10 @@ Run:
 scanningMiner
 ```
 
+Options:  
+* -c : number of chunks to mine  
+* -s : add additional blocks to ignore  
+
 Any time the turtle restarts, the program will restart and continue mining where it left off. The startup program is usr/autorun/scanningMiner.lua.
 
 ## Remote Access
