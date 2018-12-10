@@ -7,6 +7,10 @@ Builds structures using schematic files with a turtle or a command computer. Sch
 * Chest (any type)
 * Wrench (any mod)
 
+Alternatively
+* Command Computer
+* Chest (any type)
+
 ## Installation
 ```
 pastebin run uzghlbnc
