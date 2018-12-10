@@ -24,8 +24,9 @@ Place the turtle or command computer on top of a chest at the corner of the buil
 Copy a schematic file to the turtle/command computer (see downloading instructions if on a server)
 
 ## YouTube
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/DpNd4dTximA/0.jpg)](https://www.youtube.com/watch?v=DpNd4dTximA)
-
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/DpNd4dTximA/0.jpg)](https://www.youtube.com/watch?v=DpNd4dTximA)  
+[Builder setup and remote control - computercraft (slightly outdated)](https://www.youtube.com/watch?v=DpNd4dTximA)
+ 
 ## Building
 Run:
 builder <schematic file>
@@ -72,5 +73,6 @@ base64dl.lua chicken.schematic https://pastebin.com/raw/vxpHBUky
 ```
 
 ## YouTube
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/GosR_oKfjfY/0.jpg)](https://www.youtube.com/watch?v=GosR_oKfjfY)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/GosR_oKfjfY/0.jpg)](https://www.youtube.com/watch?v=GosR_oKfjfY)  
 
+[Computercraft Schematics Builder](https://www.youtube.com/watch?v=GosR_oKfjfY)
