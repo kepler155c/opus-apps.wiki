@@ -19,7 +19,7 @@ Programming and miscellaneous applications. Also contains drivers needed for oth
 A program for creating structures from schematic files using a turtle (requires core).  
 * **farms**  
 Various programs for farming resources (wood, crops, animals).  
-* **milo**  
+* **[milo](https://github.com/kepler155c/opus-apps/wiki/Milo-(crafting---storage-system))**  
 An A/E like storage implementation (requires core).  
 * **miners**  
 Mining programs.  
