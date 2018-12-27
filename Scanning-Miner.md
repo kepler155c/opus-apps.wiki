@@ -22,7 +22,7 @@ From the neural interface or pocket computer, establish trust:
 trust <turtle ID>
 ```
 
-Provide the turtle with roughly 1000 fuel. The turtle will refuel while mining with either lava or fuel (mainly lava once found).
+Provide the turtle with roughly 1000 fuel. The turtle will refuel while mining with either lava or coal (mainly lava once found).
 
 ## Mining
 Place the turtle at the center of the area you would like to mine.
