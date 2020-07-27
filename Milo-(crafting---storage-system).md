@@ -9,7 +9,7 @@ Milo is very modular and can be extended by adding additional storage, monitors,
 # Installation / Updating Milo
 Milo requires Opus OS. To install:
 
-`> pastebin run uzghlbnc` (use master-1.8 for the stable release, develop-1.8 for bleeding edge)
+`> pastebin run UzGHLbNC` (use master-1.8 for the stable release, develop-1.8 for bleeding edge)
 
 When Opus OS is installed, run the following:
 
